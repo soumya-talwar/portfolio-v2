@@ -1,6 +1,6 @@
 export const projects = [
 	{
-		url: "workout",
+		url: "toll",
 		title: "How many squats does it take to go home?",
 		description:
 			"I can't enter my apartment until I finish my workout for the day",
@@ -21,18 +21,18 @@ export const projects = [
 		gallery: [
 			{
 				type: "reel",
-				url: "https://www.instagram.com/p/Da7N8z_zU7M/",
+				url: "https://www.instagram.com/p/DfTnAc8TnGL/",
 			},
 		],
 		links: [
 			{
 				cta: "Github repo",
-				url: "https://github.com/soumya-talwar/park",
+				url: "https://github.com/soumya-talwar/toll",
 			},
 		],
 	},
 	{
-		url: "expenses",
+		url: "odit",
 		title: "My expense tracker has no manners",
 		description: "My expense tracker insults me when I spend money",
 		year: 2026,
@@ -64,7 +64,7 @@ export const projects = [
 		],
 	},
 	{
-		url: "parking",
+		url: "park",
 		title: "Bangalore lost, I found a parking spot",
 		description: "My car sings every time I find parking in Bangalore",
 		year: 2026,
@@ -90,7 +90,7 @@ export const projects = [
 		],
 	},
 	{
-		url: "marriage",
+		url: "eek",
 		title: "How to end marriage talks without saying a word",
 		description: "A talisman to protect me from talks of marriage",
 		year: 2026,
@@ -140,7 +140,7 @@ export const projects = [
 		],
 	},
 	{
-		url: "birthday",
+		url: "11may",
 		title: "30 minutes without a compliment is 30 minutes too long",
 		description:
 			"A whatsapp bot to compliment me every 30 minutes on my birthday",
