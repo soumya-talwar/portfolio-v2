@@ -1,5 +1,37 @@
 export const projects = [
 	{
+		url: "workout",
+		title: "How many squats does it take to go home?",
+		description:
+			"I can't enter my apartment until I finish my workout for the day",
+		year: 2026,
+		tools: [
+			"Siri",
+			"Apple Shortcuts",
+			"Apple Healthkit",
+			"React",
+			"Express",
+			"ML5.JS",
+			"MoveNet",
+			"Google Sheets API",
+			"TTLock API",
+			"Vercel",
+		],
+		date: "Built in 2026",
+		gallery: [
+			{
+				type: "reel",
+				url: "https://www.instagram.com/p/Da7N8z_zU7M/",
+			},
+		],
+		links: [
+			{
+				cta: "Github repo",
+				url: "https://github.com/soumya-talwar/park",
+			},
+		],
+	},
+	{
 		url: "expenses",
 		title: "My expense tracker has no manners",
 		description: "My expense tracker insults me when I spend money",
