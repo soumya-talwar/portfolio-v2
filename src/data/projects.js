@@ -2,8 +2,7 @@ export const projects = [
 	{
 		url: "toll",
 		title: "How many squats does it take to go home?",
-		description:
-			"I can't enter my apartment until I finish my workout for the day",
+		description: "I can't enter my apartment until I finish my workout",
 		year: 2026,
 		tools: [
 			"Siri",
