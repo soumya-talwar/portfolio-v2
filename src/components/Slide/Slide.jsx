@@ -1,24 +1,21 @@
 import usePageTransition from "../../hooks/usePageTransition";
 import "./Slide.css";
 
-function Slide({ index, title, year, route, hook, slideRefs, setTransition }) {
+function Slide({ index, title, year, url, slideRefs, setTransition }) {
 	const pageTransition = usePageTransition(setTransition);
 	return (
 		<div
 			className="snap"
 			data-index={index}
 			ref={(slide) => (slideRefs.current[index] = slide)}>
-			<h1>
-				<span
-					className="url"
-					onClick={() => {
-						pageTransition(`projects/${route}`);
-					}}>
-					{title.toUpperCase()}
-				</span>{" "}
-				— {year}
+			<h1
+				className="url"
+				onClick={() => {
+					pageTransition(`projects/${url}`);
+				}}>
+				{title.toUpperCase()}
 			</h1>
-			<h2>{hook.toUpperCase()}</h2>
+			<h1>[ {year} ]</h1>
 		</div>
 	);
 }

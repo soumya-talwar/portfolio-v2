@@ -13,7 +13,7 @@ function Captcha({ dialogs, setDialogs, type, setTransition }) {
 		<>
 			<div className={`screen ${dialogs[type] ? "visible" : ""}`}></div>
 			<div id="captcha" className={`wrapper ${dialogs[type] ? "visible" : ""}`}>
-				<div className="dialog">
+				<div className="dialog compliment">
 					<div className="close">
 						<h3
 							onClick={() => {

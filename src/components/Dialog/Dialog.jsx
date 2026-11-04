@@ -21,7 +21,7 @@ function Dialog({ dialogs, setDialogs, type, setTransition }) {
 			<div
 				id="projects"
 				className={`wrapper ${dialogs[type] ? "visible" : ""}`}>
-				<div className="dialog">
+				<div className={`dialog ${type}`}>
 					<div className="close">
 						<h3
 							onClick={() =>
@@ -38,9 +38,9 @@ function Dialog({ dialogs, setDialogs, type, setTransition }) {
 						{data[type].map((work) => (
 							<Folder
 								key={work.id}
-								route={work.url}
+								url={work.url}
 								title={work.title}
-								hook={work.hook}
+								description={work.description}
 								type={type}
 								tooltip={tooltip}
 								setTooltip={setTooltip}

@@ -5,9 +5,9 @@ import folderInactive from "../../assets/images/misc/folder-1.png";
 import folderActive from "../../assets/images/misc/folder-2.png";
 
 function Folder({
-	route,
+	url,
 	title,
-	hook,
+	description,
 	type,
 	tooltip,
 	setTooltip,
@@ -26,7 +26,7 @@ function Folder({
 					visible: true,
 					left: rect.left + rect.width / 2,
 					top: rect.top + 50,
-					text: hook,
+					text: description,
 				});
 			}}
 			onMouseLeave={() => {
@@ -35,13 +35,13 @@ function Folder({
 			}}
 			onClick={() => {
 				if (type === "projects") {
-					pageTransition(`projects/${route}`);
+					pageTransition(`projects/${url}`);
 					setDialogs({
 						projects: false,
 						experiments: false,
 						compliment: false,
 					});
-				} else window.open(route, "_blank", "noopener, noreferrer");
+				} else window.open(url, "_blank", "noopener, noreferrer");
 			}}>
 			<img
 				src={folder ? folderActive : folderInactive}

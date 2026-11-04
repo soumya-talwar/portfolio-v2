@@ -16,7 +16,7 @@
 
 .folder small {
 	margin-top: 0.5rem;
-	font-size: var(--font-size-small);
-	letter-spacing: var(--letter-spacing-regular);
+	font-size: 0.65rem;
+	letter-spacing: var(--letter-spacing-small);
 	line-height: 1rem;
 }

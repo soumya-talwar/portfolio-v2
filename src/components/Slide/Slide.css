@@ -8,7 +8,7 @@
 	scroll-snap-stop: always;
 }
 
-h1 .url:hover {
+h1.url:hover {
 	text-decoration: underline;
 	cursor: pointer;
 }

@@ -66,8 +66,8 @@ function Home({ setTransition }) {
 							key={project.id}
 							title={project.title}
 							year={project.year}
-							route={project.route}
-							hook={project.hook}
+							url={project.url}
+							description={project.description}
 							slideRefs={slideRefs}
 							setTransition={setTransition}
 						/>

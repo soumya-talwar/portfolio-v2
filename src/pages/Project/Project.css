@@ -21,7 +21,7 @@ body {
 	flex-grow: 0;
 	display: flex;
 	flex-direction: column;
-	gap: 0.5rem;
+	gap: 1rem;
 	padding-top: 15%;
 	padding-bottom: 5%;
 	overflow-y: scroll;
@@ -29,6 +29,13 @@ body {
 
 h3 {
 	line-height: 3rem;
+}
+
+#description {
+	font-size: var(--font-size-big);
+	font-weight: 400;
+	line-height: var(--line-height-bigger);
+	letter-spacing: var(--letter-spacing-regular);
 }
 
 #tools {

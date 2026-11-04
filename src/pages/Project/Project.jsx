@@ -25,12 +25,12 @@ function Project() {
 	const voiceRef = useRef(null);
 	const videoRefs = useRef([]);
 	const playRefs = useRef([]);
-	const project = projects.find((work) => work.route === slug);
+	const project = projects.find((work) => work.url === slug);
 	return (
 		<div id="main">
 			<div id="hook">
-				<h2 id="title">[ {project.title.toUpperCase()} ]</h2>
-				<h3>{project.headline.toUpperCase()}</h3>
+				<h2 id="title">{project.title.toUpperCase()}</h2>
+				<h3 id="description">{project.description}</h3>
 				<small id="tools">{project.tools.join(" / ")}</small>
 				<small id="date">{project.date}</small>
 				{project.audio ? (
@@ -74,14 +74,14 @@ function Project() {
 			</div>
 			<div id="gallery">
 				{project.gallery.map((item, index) => {
-					const path = `../../assets/images/${project.route}/${index + 1}`;
+					const path = `../../assets/images/${project.url}/${index + 1}`;
 					if (item.type == "reel")
 						return <Reel key={item.url} url={item.url} />;
 					else if (item.type == "image")
 						return (
 							<div className="image">
 								<img
-									key={project.route + index}
+									key={project.url + index}
 									src={visuals[`${path}.webp`]}
 									className="border"
 								/>
@@ -102,12 +102,12 @@ function Project() {
 										playRefs.current[index].classList.remove("invisible")
 									}>
 									<source
-										key={project.route + index + "1"}
+										key={project.url + index + "1"}
 										src={visuals[`${path}.webm`]}
 										type={"video/webm"}
 									/>
 									<source
-										key={project.route + index + "2"}
+										key={project.url + index + "2"}
 										src={visuals[`${path}.mp4`]}
 										type={"video/mp4"}
 									/>
@@ -152,11 +152,11 @@ function Project() {
 				id="description"
 				onEnded={() => setVoiceover(false)}>
 				<source
-					src={audio[`../../assets/audio/${project.route}.ogg`]}
+					src={audio[`../../assets/audio/${project.url}.ogg`]}
 					type="audio/ogg"
 				/>
 				<source
-					src={audio[`../../assets/audio/${project.route}.mp3`]}
+					src={audio[`../../assets/audio/${project.url}.mp3`]}
 					type="audio/mpeg"
 				/>
 			</audio>
