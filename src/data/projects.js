@@ -138,29 +138,4 @@ export const projects = [
 			},
 		],
 	},
-	{
-		url: "11may",
-		title: "30 minutes without a compliment is 30 minutes too long",
-		description:
-			"A whatsapp bot to compliment me every 30 minutes on my birthday",
-		year: 2025,
-		tools: ["Node.JS", "Twilio API", "Gemini API"],
-		date: "Built in 2025",
-		audio: "11may",
-		transcript: `A day before my birthday, I decided to build a WhatsApp bot that would send me a compliment every hour on the day. <br /><br /> I built this using a Node.js script, scheduled with GitHub Actions to run every hour. Each run picks a random entry from a list of personal achievements I put together and sends it to the Gemini API to generate a compliment. The compliment is then delivered it to me via WhatsApp using Twilio. <br /><br /> To make it more amusing, I paired some of the achievements with images, so I’d get a message that included both the compliment and a photo tied to that moment. <br /><br /> If you’re curious to build one of your own, the code is up on my GitHub.`,
-		gallery: [
-			{
-				type: "image",
-			},
-			{
-				type: "image",
-			},
-		],
-		links: [
-			{
-				cta: "Github repo",
-				url: "https://github.com/soumya-talwar/11may",
-			},
-		],
-	},
 ];
