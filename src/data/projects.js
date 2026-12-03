@@ -16,7 +16,6 @@ export const projects = [
 			"TTLock API",
 			"Vercel",
 		],
-		date: "Built in 2026",
 		gallery: [
 			{
 				type: "reel",
@@ -44,7 +43,6 @@ export const projects = [
 			"Resend",
 			"Vercel",
 		],
-		date: "Built in 2026",
 		gallery: [
 			{
 				type: "reel",
@@ -74,7 +72,6 @@ export const projects = [
 			"Vercel",
 			"Gemini Lyria API",
 		],
-		date: "Built in 2026",
 		gallery: [
 			{
 				type: "reel",
@@ -100,7 +97,6 @@ export const projects = [
 			"Keyword Spotting",
 			"Edge Impulse",
 		],
-		date: "Built in 2026",
 		gallery: [
 			{
 				type: "reel",
@@ -120,7 +116,6 @@ export const projects = [
 		description: "Win this game to win a date with me",
 		year: 2025,
 		tools: ["React", "Node.JS", "Email.JS", "Vercel"],
-		date: "Built in 2025",
 		gallery: [
 			{
 				type: "reel",
@@ -151,7 +146,6 @@ export const projects = [
 			"Acrylic Sheet",
 			"Alligator Hairclip",
 		],
-		date: "Built in 2026",
 		gallery: [
 			{
 				type: "reel",
