@@ -138,4 +138,31 @@ export const projects = [
 			},
 		],
 	},
+	{
+		url: "jive",
+		title: "Can't you see that I'm ready to dance?",
+		description: "A hairpin that helps people ask me for a jive dance",
+		year: 2026,
+		tools: [
+			"ESP32",
+			"LCD Screen",
+			"Battery",
+			"TFT_eSPI",
+			"Acrylic Sheet",
+			"Alligator Hairclip",
+		],
+		date: "Built in 2026",
+		gallery: [
+			{
+				type: "reel",
+				url: "https://www.instagram.com/p/DgcKr9Fzlp5/",
+			},
+		],
+		links: [
+			{
+				cta: "Github repo",
+				url: "https://github.com/soumya-talwar/jive",
+			},
+		],
+	},
 ];
